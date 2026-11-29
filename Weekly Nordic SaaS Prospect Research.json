@@ -1,0 +1,108 @@
+﻿{
+  "name": "Weekly Nordic SaaS Prospect Research",
+  "type": "SHARED",
+  "summary": "",
+  "description": "",
+  "tags": [],
+  "blogUrl": "",
+  "metadata": {
+    "externalId": "Zx1Hfz9pxZkvV3GXKR7ng"
+  },
+  "author": "xingyu wang",
+  "categories": [],
+  "pieces": [
+    "@activepieces/piece-schedule",
+    "@activepieces/piece-ai"
+  ],
+  "flows": [
+    {
+      "displayName": "Weekly Nordic SaaS Prospect Research",
+      "trigger": {
+        "name": "trigger",
+        "valid": true,
+        "displayName": "每周",
+        "nextAction": {
+          "name": "step_1",
+          "skip": false,
+          "type": "PIECE",
+          "valid": true,
+          "settings": {
+            "input": {
+              "prompt": "For this test run, find one Sweden- or Nordic-based B2B SaaS prospect that is not already in the Prospects sheet. Read the sheet and check the normalized domain before adding anything. If it is a duplicate, stop without adding a row. If it is new and supported by reliable public sources, add exactly one row using the existing headers. Draft an email for human review only. Do not send any email.",
+              "agentId": "P8snVNEFWWeeTqoVpUoTe",
+              "maxSteps": 20,
+              "agentTools": [],
+              "aiProviderModel": {
+                "model": "smart",
+                "configId": "nUSEkIIIQ5Kdf48KXarft",
+                "provider": "activepieces"
+              },
+              "structuredOutput": []
+            },
+            "pieceName": "@activepieces/piece-ai",
+            "actionName": "run_agent",
+            "sampleData": {},
+            "pieceVersion": "0.16.1",
+            "propertySettings": {
+              "prompt": {
+                "type": "MANUAL"
+              },
+              "agentId": {
+                "type": "MANUAL"
+              },
+              "maxSteps": {
+                "type": "MANUAL"
+              },
+              "agentTools": {
+                "type": "MANUAL"
+              },
+              "aiProviderModel": {
+                "type": "MANUAL"
+              },
+              "structuredOutput": {
+                "type": "MANUAL"
+              }
+            },
+            "errorHandlingOptions": {
+              "retryOnFailure": {
+                "value": false
+              },
+              "continueOnFailure": {
+                "value": false
+              }
+            }
+          },
+          "displayName": "运行代理",
+          "lastUpdatedDate": "2026-11-29T20:03:20.977Z"
+        },
+        "lastUpdatedDate": "2026-11-29T20:02:01.553Z",
+        "type": "PIECE_TRIGGER",
+        "settings": {
+          "propertySettings": {
+            "timezone": {
+              "type": "MANUAL"
+            },
+            "day_of_the_week": {
+              "type": "MANUAL"
+            },
+            "hour_of_the_day": {
+              "type": "MANUAL"
+            }
+          },
+          "pieceName": "@activepieces/piece-schedule",
+          "pieceVersion": "0.1.25",
+          "triggerName": "every_week",
+          "input": {
+            "timezone": "Europe/Stockholm",
+            "day_of_the_week": 1,
+            "hour_of_the_day": 9
+          }
+        }
+      },
+      "valid": true,
+      "schemaVersion": "28",
+      "notes": []
+    }
+  ],
+  "status": "PUBLISHED"
+}
